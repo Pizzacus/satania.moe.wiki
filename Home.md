@@ -71,7 +71,7 @@ All you have to do is to edit the second value **and leave the first one as it i
 
 Now, in the JSON, you're going to encounter some HTML tags, do not touch them too much, you don't really need to.
 
-A common tag for example, would be `<b>` which makes a text bold, or `<br />` which returns the line or even `<i class=\"mdi mdi-something\">` which adds icons, you don't need to know them, well, except this one...
+A common tag, for example, would be `<b>` which makes a text bold, or `<br />` which returns the line or even `<i class=\"mdi mdi-something\">` which adds icons, you don't need to know them, well, except this one...
 
 ## Non-breaking space
 
@@ -87,6 +87,12 @@ The image on the left has some non-breaking spaces, the image on the right doesn
 Non-breaking spaces look like spaces but behave differently, you know spaces allow words to line-break, well, the non-breaking space... Doesn't do that! It's like glue between the words, they'll always be next to each other...
 
 You should try to use that to balance the lines and, only if possible, to put related words on the same line, like how I made it so "stop saying that" is its own line.
+
+## Once the translation is done
+
+Just send the JSON file to me using discord!
+
+Or do a pull request if you forked the project, that's more convienent for me, but you don't have to.
 
 ***
 
