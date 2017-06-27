@@ -23,7 +23,7 @@ Then extract the .zip anywhere you want, of course.
 
 ## Preparing the translation
 
-Open a command line in the folder of the project, to do do, go in the folder with the explorer, then click on "File" on the top left, and then click on "Open command prompt".
+Open a command line in the folder of the project, to do so, go in the folder with the explorer, then click on "File" on the top left, and then click on "Open command prompt".
 
 Once you're there, you just have a few commands to type, and you'll be ready to translate!
 
